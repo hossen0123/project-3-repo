@@ -1,0 +1,80 @@
+.container{
+    display: grid;
+    width: 1281px;
+    height: 756px;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    justify-content: center;
+    margin: auto;
+}
+.main-container{
+    text-align: center;
+}
+.items{
+   padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid white;
+    
+}
+.child-items{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.card-section{
+    width: 350px;
+    height: 438px;
+    border-radius: 10px;
+    border: 2px solid whitesmoke;
+    background-color: white;
+    
+    
+}
+.footer-section{
+    width: 350px;
+    height: 438px;
+    border-radius: 10px;
+    border: 2px solid whitesmoke;
+    background-color: white;
+}
+.pareant-main{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    justify-content: center;
+}
+.child-pareant{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    justify-content: center;
+    
+}
+.card-pareant{
+    margin-top: 50px;
+}
+.button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: black;
+    color: aliceblue;
+}
+.footer-button{
+    text-align: center;
+    margin-top: 20px;
+    
+}
+.footer-icon{
+   display: flex; 
+   gap: 12px;
+}
+.last-footer{
+    display: flex;
+    gap: 70px;
+    margin-top: 30px;
+    justify-content: center;
+}
+.pareant-shift{
+   margin-left: 15px; 
+}
